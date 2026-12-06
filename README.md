@@ -542,3 +542,7 @@ Bu depo, AIAA DBF yarışmasına hazırlanan tüm üniversite ve mühendislik ta
 **AIAA DBF yarışmasına hazırlanan tüm takımlara başarılı bir yarışma sezonu dileriz! 🏆✈️🌪️**
 
 </div>
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
